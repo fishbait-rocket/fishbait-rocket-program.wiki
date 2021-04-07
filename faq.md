@@ -30,4 +30,4 @@ No, there is not a FishBait Rocket discord and there will never be one.
 This is because distributing or talking about cheats or hack clients is against discord TOS.
 
 Do not be fooled by servers posing as FishBait Rocket and distributing downloads.
-There are only 2 places you can download it from: the [github repository](https://github.com/fishbait-rocket/fishbait-rocket-program) (if you want to manually build the program) or [website](fishbait-rocket.github.io) (pre-built)
+There are only 2 places you can download it from: the [github repository](https://github.com/fishbait-rocket/fishbait-rocket-program) (if you want to manually build the program) or website (fishbait-rocket.github.io - pre built)
